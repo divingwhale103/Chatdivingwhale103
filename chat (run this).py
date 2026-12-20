@@ -1,4 +1,4 @@
-# copyright amir inc. all rights reserved. all registered trademarks belong to their parent company
+# copyright divingwhale103 on github inc. all rights reserved. all registered trademarks belong to their parent company
 print("importing stuff and defining variables and functions......")
 import os
 import random
@@ -83,10 +83,10 @@ questionsmadeuser = [
 "who is your owner?"
 ]
 answersmadeai = [
-"the brilliant ceo of amir inc. (amir) made me!",
-"my owner is amir!",
-"my creator is amir inc!",
-"the smart minds made me at amir inc!"
+"the brilliant ceo of divingwhale103 on github inc. (divingwhale103 on github) made me!",
+"my owner is divingwhale103 on github!",
+"my creator is divingwhale103 on github inc!",
+"the smart minds made me at divingwhale103 on github inc!"
 ]
 questionsparisuser = [
 "whats the capital of france",
@@ -222,9 +222,9 @@ questionswhouser = [
 "can you tell me who are you"
 ]
 answerswhoai = [
-f"i'm ai (kinda)! version: {v}, made with python by amir Inc!",
-f"i'm just a chatbot named ai (kinda), version is {v}. by amir Inc.",
-f"i'm a project by amir Inc! ver {v}!"
+f"i'm ai (kinda)! version: {v}, made with python by divingwhale103 on github Inc!",
+f"i'm just a chatbot named ai (kinda), version is {v}. by divingwhale103 on github Inc.",
+f"i'm a project by divingwhale103 on github Inc! ver {v}!"
 ]
 questionsramuser = [
 "whats ram?",
@@ -423,8 +423,8 @@ while True:
         input()
     elif prompt == "version":
         print(f"message: version {v}")
-        print("message: this script belongs to amir Inc. All Rights Reserved!")
-        print("message: Copyright amir Inc.")
+        print("message: this script belongs to divingwhale103 on github Inc. All Rights Reserved!")
+        print("message: Copyright divingwhale103 on github Inc.")
         print(msg)
         input()
     elif prompt in questionsimgooduser:
