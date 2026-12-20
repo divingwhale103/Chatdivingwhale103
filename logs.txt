@@ -104,3 +104,67 @@ user: amir
 ai (kinda): ai (kinda): i do not understand that yet
 user: hello!
 ai (kinda): hi there!
+user: dude
+ai (kinda): ai (kinda): i do not understand that yet
+user: dude
+ai (kinda): ai (kinda): i do not understand that yet
+user: dude
+ai (kinda): ai (kinda): i do not understand that yet
+user: hello
+ai (kinda): hello!
+user: dude
+ai (kinda): ai (kinda): i do not understand that yet
+user: dude
+ai (kinda): ai (kinda): i do not understand that yet
+user: oh its cool
+ai (kinda): ai (kinda): i do not understand that yet
+user: maybe this?
+ai (kinda): ai (kinda): i do not understand that yet
+user: nice
+ai (kinda): ai (kinda): i do not understand that yet
+user: im doing great!
+ai (kinda): that's amazing to hear!
+user: whore
+ai (kinda): ai (kinda): i do not understand that yet
+user: fuck
+ai (kinda): ai (kinda): i do not understand that yet
+user: bitch
+ai (kinda): ai (kinda): i do not understand that yet
+user: hel
+ai (kinda): ai (kinda): i don't understand 'hel', did you mean 'hello'?
+user: i wonder
+ai (kinda): ai (kinda): i do not understand that yet
+user: am i cool
+ai (kinda): ai (kinda): i do not understand that yet
+user: are you smart?
+ai (kinda): ai (kinda): i do not understand that yet
+user: shut up
+ai (kinda): ai (kinda): i do not understand that yet
+user: you dont understand anything
+ai (kinda): ai (kinda): i do not understand that yet
+user: ok
+ai (kinda): ai (kinda): i do not understand that yet
+user: hello
+ai (kinda): hi!
+user: hey!
+ai (kinda): hello!
+user: are you smart?
+ai (kinda): Nope, I'm not smart! But you can call me smart if you want!
+user: what
+ai (kinda): ai (kinda): i don't understand 'what', did you mean 'what coding language were you made with'?
+user: what coding language
+ai (kinda): ai (kinda): i don't understand 'what coding language', did you mean 'what coding language were you made with'?
+user: what coding language were you made in?
+ai (kinda): ai (kinda): i do not understand that yet
+user: what coding language are you made in?
+ai (kinda): ai (kinda): i do not understand that yet
+user: what
+ai (kinda): ai (kinda): i don't understand 'what', did you mean 'what coding language were you made with'?
+user: what coding language were you made with>
+ai (kinda): ai (kinda): i do not understand that yet
+user: what coding language were you made with?
+ai (kinda): my owner made me with python and hopes and dreams!
+user: joke
+ai (kinda): what do you call a fake noodle? an im-pasta
+user: exit\
+ai (kinda): ai (kinda): i do not understand that yet

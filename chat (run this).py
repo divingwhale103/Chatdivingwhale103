@@ -11,10 +11,10 @@ def log(user, ai):
 def idk(answer):
     ans = ""
     for letter in answer:
-        os.system("cls" if os.name =="nt" else "clear")
         ans += letter
-        print(f"ai (kinda): {ans}")
-        time.sleep(0.00185)
+        print(f"ai (kinda): {ans}", end="\r")
+        time.sleep(0.00999)
+    print()
 v = "v2.3.8"
 msg = "message: press enter to continue"
 greetingsuser = [
@@ -33,7 +33,9 @@ greetingsuser = [
 "whats up?",
 "what's up?",
 "whats up",
-"what's up"
+"what's up",
+"hey",
+"hey!"
 ]
 greetingsai = [
 "hello there!",
@@ -294,7 +296,43 @@ censor = [
     "fucking",
     "ass",
     "nigger",
-    "nigga"
+    "nigga",
+    "whore"
+]
+questionswyduser = [
+    "what are you doing?",
+    "what are you doing",
+    "wyd"
+]
+answerswydai = [
+    "I'm just eating some ram while processing stuff on your pc!",
+    "I'm making a response!",
+    "Just munching on ram!"
+]
+questionsrealuser = [
+    "are you real?",
+    "are you real",
+    "are you real or no?",
+    "are you real or no"
+]
+answersrealai = [
+    "No, I'm not real! I'm just a python script!",
+    "Nope, I'm not real!",
+    "No! I'm just a chatbot!"
+]
+questionssmartuser = [
+    "are you smart?",
+    "are you smart",
+    "are you smart or stupid?",
+    "are you smart or stupid",
+    "are you smart or not?",
+    "are you smart or not"
+]
+answerssmartai = [
+    "Nope, I'm not smart! But you can call me smart if you want!",
+    "No, I'm not smart!",
+    "No, I'm not smart since I have literal hardcoded inputs and messages!",
+    "Nope, I'm not smart!"
 ]
 commands = [
 "exit - closes the app",
@@ -307,7 +345,8 @@ commands = [
 ]
 master = (
     questionshayuser + questionsimgooduser + questionslanguser + questionsmadeuser + questionsparisuser + questionspyuser + questionsthanksuser
-     + questionsusername + sorryuser + greetingsuser + questionsramuser + questionscpuuser + questionsgpuuser + questionswhouser + usersnamequestions + byeuser
+     + questionsusername + sorryuser + greetingsuser + questionsramuser + questionscpuuser + questionsgpuuser + questionswhouser + usersnamequestions
+     + byeuser + questionswyduser + questionssmartuser
 )
 while True:
     os.system("cls" if os.name == "nt" else "clear")
@@ -504,6 +543,24 @@ while True:
         messageaigpu = random.choice(answersgpuai)
         idk(messageaigpu)
         log(prompt, messageaigpu)
+        print(msg)
+        input()
+    elif prompt in questionswyduser:
+        messageaiwyd = random.choice(answerswydai)
+        idk(messageaiwyd)
+        log(prompt, messageaiwyd)
+        print(msg)
+        input()
+    elif prompt in questionsrealuser:
+        messageaireal = random.choice(answersrealai)
+        idk(messageaireal)
+        log(prompt, messageaiwyd)
+        print(msg)
+        input()
+    elif prompt in questionssmartuser:
+        messageaismart = random.choice(answerssmartai)
+        idk(messageaismart)
+        log(prompt, messageaismart)
         print(msg)
         input()
     else:
