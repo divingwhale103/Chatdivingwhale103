@@ -15,7 +15,7 @@ def idk(answer):
         print(f"ai (kinda): {ans}", end="\r")
         time.sleep(0.00999)
     print()
-v = "v2.3.8"
+v = "v2.3.9"
 msg = "message: press enter to continue"
 greetingsuser = [
 "hello",
