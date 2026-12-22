@@ -15,7 +15,7 @@ def idk(answer):
         print(f"ai (kinda): {ans}", end="\r")
         time.sleep(0.00999)
     print()
-v = "v2.3.9"
+v = "v2.4.0"
 msg = "message: press enter to continue"
 greetingsuser = [
 "hello",
@@ -35,7 +35,11 @@ greetingsuser = [
 "whats up",
 "what's up",
 "hey",
-"hey!"
+"hey!",
+"gm",
+"gm!",
+"good morning!",
+"good morning"
 ]
 greetingsai = [
 "hello there!",
@@ -297,7 +301,10 @@ censor = [
     "ass",
     "nigger",
     "nigga",
-    "whore"
+    "whore",
+    "fucker",
+    "bitchass",
+    "dumbass"
 ]
 questionswyduser = [
     "what are you doing?",
@@ -326,13 +333,91 @@ questionssmartuser = [
     "are you smart or stupid?",
     "are you smart or stupid",
     "are you smart or not?",
-    "are you smart or not"
+    "are you smart or not",
+    "can you tell me if you are smart or not?",
+    "can you tell me if you are smart or not",
+    "can you tell me if you are smart or stupid?",
+    "can you tell me if you are smart or stupid"
 ]
 answerssmartai = [
     "Nope, I'm not smart! But you can call me smart if you want!",
     "No, I'm not smart!",
     "No, I'm not smart since I have literal hardcoded inputs and messages!",
     "Nope, I'm not smart!"
+]
+questionsaiuser = [
+    "what is an ai?",
+    "what is an ai",
+    "what is ai?",
+    "what is ai",
+    "can you tell me what is an ai?",
+    "can you tell me what is an ai",
+    "can you tell me what is ai?",
+    "can you tell me what is ai",
+    "what is artificial intelligence?",
+    "what is artificial intelligence",
+    "can you tell me what is artificial intelligence?",
+    "can you tell me what is artificial intelligence",
+    "can you tell me whats artificial intelligence?",
+    "can you tell me whats artificial intelligence",
+    "can you tell me what's artificial intelligence?",
+    "can you tell me what's artificial intelligence"
+]
+answersaiai = [
+    "AI stands for artificial intelligence! It can answer questions and do tasks!",
+    "AI is artifical intelligence! It can do human tasks!",
+    "AI = artificial intelligence! It can replicate a human brain if it's smart enough!"
+]
+questionsbrduser = [
+    "im bored",
+    "im bored!",
+    "i'm bored",
+    "i'm bored!",
+    "im bored, what to do?",
+    "im bored! what to do?",
+    "im bored, what to do",
+    "im bored! what to do",
+    "im bored what to do?",
+    "im bored what to do",
+    "im bored, can you tell me what to do?",
+    "im bored, can you tell me what to do",
+    "im bored can you tell me what to do?",
+    "im bored can you tell me what to do",
+    "im bored! can you tell me what to do?",
+    "im bored! can you tell me what to do"
+]
+answersbrdai = [
+    "I can tell you a joke! Just type 'joke'!",
+    "You can play with my commands if you want!",
+    "If you saved your name, you can type 'whats my name' for your name!"
+]
+questionsosuser = [
+    "what is an os?",
+    "what is an os",
+    "what is os?",
+    "what is os",
+    "whats an os",
+    "whats an os?",
+    "what's an os",
+    "what's an os?",
+    "what is an operating system?",
+    "what is an operating system",
+    "can you tell me what is an os",
+    "can you tell me what is an os?",
+    "can you tell me what is an operating system?",
+    "can you tell me what is an operating system",
+    "can you tell me what is os",
+    "can you tell me what is os?",
+    "can you tell me whats os?",
+    "can you tell me whats os",
+    "can you tell me what's os?",
+    "can you tell me what's os",
+    "can you tell me what is an os?",
+    "can you tell me what is an os",
+]
+answersaios = [
+    "An os (or operating system) is your system that's installed (an example is windows)",
+    "An os (or operating system) is a system on a pc that's installed (example: windows)"
 ]
 commands = [
 "exit - closes the app",
@@ -346,7 +431,7 @@ commands = [
 master = (
     questionshayuser + questionsimgooduser + questionslanguser + questionsmadeuser + questionsparisuser + questionspyuser + questionsthanksuser
      + questionsusername + sorryuser + greetingsuser + questionsramuser + questionscpuuser + questionsgpuuser + questionswhouser + usersnamequestions
-     + byeuser + questionswyduser + questionssmartuser
+     + byeuser + questionswyduser + questionssmartuser + questionsaiuser + questionsbrduser + questionsosuser
 )
 while True:
     os.system("cls" if os.name == "nt" else "clear")
@@ -554,13 +639,31 @@ while True:
     elif prompt in questionsrealuser:
         messageaireal = random.choice(answersrealai)
         idk(messageaireal)
-        log(prompt, messageaiwyd)
+        log(prompt, messageaireal)
         print(msg)
         input()
     elif prompt in questionssmartuser:
         messageaismart = random.choice(answerssmartai)
         idk(messageaismart)
         log(prompt, messageaismart)
+        print(msg)
+        input()
+    elif prompt in questionsaiuser:
+        messageaiai = random.choice(answersaiai)
+        idk(messageaiai)
+        log(prompt, messageaiai)
+        print(msg)
+        input()
+    elif prompt in questionsbrduser:
+        messageaibrd = random.choice(answersbrdai)
+        idk(messageaibrd)
+        log(prompt, messageaibrd)
+        print(msg)
+        input()
+    elif prompt in questionsosuser:
+        messageaios = random.choice(answersaios)
+        idk(messageaios)
+        log(prompt, messageaios)
         print(msg)
         input()
     else:
