@@ -1,4 +1,5 @@
 # copyright divingwhale103 on github inc. all rights reserved. all registered trademarks belong to their parent company
+# hi
 print("importing stuff and defining variables and functions......")
 import os
 import random
