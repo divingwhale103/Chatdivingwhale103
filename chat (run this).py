@@ -669,7 +669,7 @@ while True:
         input()
     else:
         for swearword in censor:
-            if swearword in prompt:
+            if swearword in prompt.split():
                 if swear > 2:
                     input("warning: user sweared more than 3 times, press enter to exit")
                     exit()
