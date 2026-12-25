@@ -16,7 +16,7 @@ def idk(answer):
         print(f"ai (kinda): {ans}", end="\r")
         time.sleep(0.00999)
     print()
-v = "v2.4.0"
+v = "v2.4.1"
 msg = "message: press enter to continue"
 greetingsuser = [
 "hello",
@@ -432,7 +432,7 @@ commands = [
 master = (
     questionshayuser + questionsimgooduser + questionslanguser + questionsmadeuser + questionsparisuser + questionspyuser + questionsthanksuser
      + questionsusername + sorryuser + greetingsuser + questionsramuser + questionscpuuser + questionsgpuuser + questionswhouser + usersnamequestions
-     + byeuser + questionswyduser + questionssmartuser + questionsaiuser + questionsbrduser + questionsosuser
+     + byeuser + questionswyduser + questionssmartuser + questionsaiuser + questionsbrduser + questionsosuser + questionsrealuser
 )
 while True:
     os.system("cls" if os.name == "nt" else "clear")
@@ -669,7 +669,7 @@ while True:
         input()
     else:
         for swearword in censor:
-            if swearword in prompt.split():
+            if swearword in prompt.strip(r"!?_+=1234567890\/").split():
                 if swear > 2:
                     input("warning: user sweared more than 3 times, press enter to exit")
                     exit()
